@@ -19,7 +19,7 @@ Update log
 
 #### **API Access Address**
 
--   API access address: api-fix-premium.coinsuper.com
+-   API access address: apifix.coinsuper.com
 -   API access portal: 1443
 -   API access protocol: TCP(SSL)
 
@@ -82,7 +82,7 @@ SenderCompID=$accessKey；
 $accessKey and $secretKey are acquired by API access.
 ```
 
-[Get API Access](https://premium-exp.coinsuper.com)
+[Get API Access](https://apifix.coinsuper.com)
 
 ##### **Signature Generation Sample**
 
